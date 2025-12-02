@@ -8,7 +8,7 @@ export const HomePage = () => {
   };
   return (
     <>
-      <button onClick={() => moDificarTitulo}>CAMBIAR TITULO</button>
+      <button onClick={() => moDificarTitulo()}>CAMBIAR TITULO</button>
       <h1>{titulo}</h1>
     </>
   );
