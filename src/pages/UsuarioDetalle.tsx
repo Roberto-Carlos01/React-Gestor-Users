@@ -10,6 +10,7 @@ export const UsuarioDetallePage = () => {
         {/* <label htmlFor="">{usuario.nombre}</label>
         <label htmlFor="">{usuario.correo}</label>
         <label htmlFor="">{usuario.rol}</label> */}
+        <br />
         <label htmlFor="">
           Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum,
           reprehenderit esse? Tempora ea amet asperiores doloremque veniam
