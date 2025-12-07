@@ -1,9 +1,10 @@
 import type { UsuarioResponse } from "../../types/response/usuarios.response";
 import { useEffect, useState } from "react";
 interface UsuarioDetalleProps {
-  usuario?: UsuarioResponse;
+  usuario: UsuarioResponse | null;
+  onCancel: (modalOpen: boolean) => void;
 }
-export const UsuarioForm = ({ usuario }: UsuarioDetalleProps) => {
+export const UsuarioForm = ({ usuario, onCancel }: UsuarioDetalleProps) => {
   const [usuarioFormData, setUsuarioFormData] = useState<UsuarioResponse>();
   const initComponent = () => {
     if (usuario) {
